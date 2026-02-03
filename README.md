@@ -18,7 +18,7 @@ cp -r hype/skills/hype ~/.claude/skills/hype
 
 ## How It Works
 
-hype keeps your project on track with 4 files in `doc/`:
+hype keeps your project on track with 4 files in `.hype/`:
 
 | File | Who writes | What it's for |
 |------|-----------|---------------|
@@ -45,7 +45,7 @@ or just talk to Claude:
 ```
 
 Then Claude will:
-1. Set up `doc/` with all tracking files
+1. Set up `.hype/` with all tracking files
 2. Plan tasks **with you** — won't start without your OK
 3. Document → Implement → Test → Update for each task
 4. Never advance without passing tests
@@ -55,10 +55,9 @@ Even works for **non-code** projects like writing or research.
 
 ## Example
 
-After a few cycles, your `doc/` looks like this:
+After a few cycles, your `.hype/` looks like this:
 
-**doc/TODO.md**
-
+**.hype/TODO.md**
 ```markdown
 ## Phase 1 — Foundation
 - [x] P0: Set up project with Cargo.toml
@@ -69,8 +68,7 @@ After a few cycles, your `doc/` looks like this:
 - [ ] P1: Implement parser
 ```
 
-**doc/KNOWLEDGE.md**
-
+**.hype/KNOWLEDGE.md**
 ```markdown
 ## Architecture
 - Hand-written recursive descent parser, no external deps

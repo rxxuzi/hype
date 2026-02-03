@@ -43,7 +43,7 @@ For each completed task, tests must cover at minimum:
 
 ## Pre-Completion Checklist
 
-Before marking any task `[x]` in doc/TODO.md:
+Before marking any task `[x]` in .hype/TODO.md:
 
 1. ✅ All **new** tests pass
 2. ✅ All **existing** tests still pass (no regressions)

@@ -1,6 +1,6 @@
 # Document Templates
 
-## doc/IDEA.md
+## .hype/IDEA.md
 
 User-owned freeform scratchpad. Only create or modify when the user explicitly asks.
 
@@ -14,7 +14,7 @@ User-owned freeform scratchpad. Only create or modify when the user explicitly a
 -
 ```
 
-## doc/TODO.md
+## .hype/TODO.md
 
 Phase-structured task plan. Created by Claude with user approval.
 
@@ -45,7 +45,7 @@ Phase-structured task plan. Created by Claude with user approval.
 _Open questions, constraints, decisions._
 ```
 
-## doc/PROGRESS.md
+## .hype/PROGRESS.md
 
 Append-only execution log. **Never modify or delete existing entries.**
 
@@ -104,7 +104,7 @@ Append when all tasks are done:
 **Summary**: What was accomplished
 ```
 
-## doc/KNOWLEDGE.md
+## .hype/KNOWLEDGE.md
 
 Accumulated project knowledge. Updated when tasks reveal reusable insights. Read first on session restart.
 

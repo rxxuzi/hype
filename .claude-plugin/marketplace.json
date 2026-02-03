@@ -1,0 +1,32 @@
+{
+  "name": "hype",
+  "owner": {
+    "name": "rxxuzi",
+    "email": ""
+  },
+  "metadata": {
+    "description": "Document-driven development with test-gated progression",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "hype",
+      "source": "./",
+      "description": "Document-driven development: Plan → Document → Implement → Test → Repeat. Enforces doc/ tracking and test-gated task progression for multi-language projects.",
+      "version": "1.0.0",
+      "keywords": [
+        "document-driven",
+        "tdd",
+        "todo",
+        "progress",
+        "testing",
+        "workflow",
+        "multi-language",
+        "hype"
+      ],
+      "skills": [
+        "./skills/hype"
+      ]
+    }
+  ]
+}
